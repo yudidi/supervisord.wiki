@@ -1,1 +1,1 @@
-see this issue 
+see this issue [windows 的打包方式](https://github.com/ochinchina/supervisord/issues/363)
